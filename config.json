@@ -1,0 +1,101 @@
+{
+    "bus_gif": {
+        "video": "data/bus.gif",
+        "tracker": "MIL",
+        "frame_range": [
+            33,
+            63
+        ],
+        "rois": [
+            {
+                "x": 133,
+                "y": 95,
+                "w": 52,
+                "h": 54
+            }
+        ]
+    },
+    "drifting_mp4_wheel": {
+        "video": "data/drifting.mp4",
+        "tracker": "TLD",
+        "frame_range": [
+            0,
+            24
+        ],
+        "rois": [
+            {
+                "x": 409,
+                "y": 219,
+                "w": 49,
+                "h": 47
+            }
+        ]
+    },
+    "drifting_mp4_2-wheels": {
+        "video": "data/drifting.mp4",
+        "tracker": "TLD",
+        "frame_range": [
+            0,
+            24
+        ],
+        "rois": [
+            {
+                "x": 409,
+                "y": 219,
+                "w": 49,
+                "h": 47
+            },
+            {
+                "x": 227,
+                "y": 224,
+                "w": 46,
+                "h": 48
+            }
+        ]
+    },
+    "glass_gif": {
+        "video": "data/glass.gif",
+        "frame_range": [
+            0,
+            18
+        ],
+        "rois": [
+            {
+                "x": 278,
+                "y": 37,
+                "w": 63,
+                "h": 97
+            }
+        ]
+    },
+    "bmv_mp4": {
+        "video": "data/bmv.mp4",
+        "frame_range": [
+            0,
+            120
+        ],
+        "rois": [
+            {
+                "x": 320,
+                "y": 180,
+                "w": 140,
+                "h": 90
+            }
+        ]
+    },
+    "bmv_mp4_bmv4": {
+        "video": "data/bmv.mp4",
+        "frame_range": [
+            75,
+            258
+        ],
+        "rois": [
+            {
+                "x": 666,
+                "y": 306,
+                "w": 158,
+                "h": 256
+            }
+        ]
+    }
+}
