@@ -97,5 +97,50 @@
                 "h": 256
             }
         ]
+    },
+    "shrimp-king": {
+        "video": "data/shrimp-king.mp4",
+        "tracker": "MIL",
+        "frame_range": [
+            0,
+            0
+        ],
+        "rois": []
+    },
+    "shrimp-king_mp4_shrimp": {
+        "video": "data/shrimp-king.mp4",
+        "frame_range": [
+            0,
+            29
+        ],
+        "rois": [
+            {
+                "x": 66,
+                "y": 50,
+                "w": 133,
+                "h": 100
+            }
+        ]
+    },
+    "bmv_mp4_bmv4_roi2": {
+        "video": "data/bmv.mp4",
+        "frame_range": [
+            110,
+            243
+        ],
+        "rois": [
+            {
+                "x": 680,
+                "y": 325,
+                "w": 233,
+                "h": 269
+            },
+            {
+                "x": 331,
+                "y": 187,
+                "w": 318,
+                "h": 124
+            }
+        ]
     }
 }
